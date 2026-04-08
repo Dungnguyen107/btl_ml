@@ -125,6 +125,9 @@ y_pred_rf = rf_clf.predict(X_test)
 dt_metrics = get_metrics(y_test, y_pred_dt)
 rf_metrics = get_metrics(y_test, y_pred_rf)
 
+# print("\n DETAILED REPORT (Random Forest):")
+# print(classification_report(y_test, y_pred_rf, target_names=['Low', 'Medium', 'High']))
+
 # 6. confusion_matrixn for both models
 classes = ['Low', 'Medium', 'High']
 fig, axes = plt.subplots(1, 2, figsize=(15, 6))
