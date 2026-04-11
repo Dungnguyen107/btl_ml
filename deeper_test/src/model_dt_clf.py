@@ -8,7 +8,6 @@ from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier, export_text
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support, confusion_matrix
 
-
 # Function
 def get_metrics(y_true, y_pred):
     acc = accuracy_score(y_true, y_pred)
