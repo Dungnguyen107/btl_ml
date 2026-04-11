@@ -3,13 +3,14 @@
 Dự án phân tích ảnh hưởng của mạng xã hội đến mức độ nghiện và năng suất học tập của sinh viên bằng các thuật toán Học máy (Classification & Regression).
 
 ##  Project Structure
+```bash
 .
 ├── .venv/                   # Virtual environment
 ├── plots/                   # Thư mục chứa các biểu đồ EDA và kết quả mô hình
 ├── main.py                  # Mã nguồn chính xử lý dữ liệu và huấn luyện mô hình
 ├── requirements.txt         # Danh sách các thư viện cần thiết
 └── social_media_productivity_6000.csv  # Bộ dữ liệu gốc
-
+```
 ## Overview Project
 Dự án triển khai hai bài toán cốt lõi trong Machine Learning:
 ### 1. Classification (Bài toán Phân loại)
@@ -46,4 +47,10 @@ pip install -r requirements.txt
 - chạy code:
 ```bash
 python main.py
+```
+
+- để chạy trong deeper_test:
+```bash
+cd .\deeper_test\src
+python model_....
 ```
