@@ -30,7 +30,7 @@ output_dir = base_dir/"plots"
 df =  pd.read_csv(dataset_path)
 
 # print(df.info()) # get overview about dataset, 8 columns contain number float64, 1 column contains object
-# print(df.describe()) # descriptive statistics (for summarize the dataset before applying machine learning/ deeper analysis)
+# print(df.describe()) # descriptive statistics (for summarizing the dataset before applying machine learning/ deeper analysis)
 
 # Pre-processing dataset
 # print(df.isnull().sum())
@@ -38,7 +38,7 @@ df =  pd.read_csv(dataset_path)
 df = df.fillna(df.median(numeric_only=True))
 df['addiction_level'] = df['addiction_level'].fillna(df['addiction_level'].mode()[0])
 
-# ================ Exploratary Data Analysis ================
+# ================ Exploratory Data Analysis ================
 # Use Bar Plot for count addiction level
 sb.countplot(x=df['addiction_level'])
 plt.title("Addiction Level Distribution")
@@ -103,7 +103,7 @@ plt.close()
 addiction_mapping = {'Low': 0, 'Medium': 1, 'High': 2}
 df['addiction_level'] = df['addiction_level'].map(addiction_mapping)
 
-# ---- Target 1: Classification: Precdict Addiction Level -----
+# ---- Target 1: Classification: Predict Addiction Level -----
 # 1. Prepare Data (X: Input, Y: Output)
 X_class = df.drop(columns=['addiction_level']) 
 y_class = df['addiction_level']
@@ -114,30 +114,30 @@ X_train, X_test, y_train, y_test = train_test_split(X_class, y_class, test_size=
 # 3. Model Decision Tree (dt: decision tree, clf: classification)
 dt_clf = DecisionTreeClassifier(random_state=42)
 dt_clf.fit(X_train, y_train)
-y_pred_dt = dt_clf.predict(X_test)
+y_pred_dt_clf = dt_clf.predict(X_test)
 
 # 4. Model Random Forest (rf: random forest, clf: classification)
 rf_clf = RandomForestClassifier(n_estimators=100, random_state=42)
 rf_clf.fit(X_train, y_train)
-y_pred_rf = rf_clf.predict(X_test)
+y_pred_rf_clf = rf_clf.predict(X_test)
 
 # 5. Get metrics for both models
-dt_metrics = get_metrics(y_test, y_pred_dt)
-rf_metrics = get_metrics(y_test, y_pred_rf)
+dt_metrics = get_metrics(y_test, y_pred_dt_clf)
+rf_metrics = get_metrics(y_test, y_pred_rf_clf)
 
 # print("\n DETAILED REPORT (Random Forest):")
-# print(classification_report(y_test, y_pred_rf, target_names=['Low', 'Medium', 'High']))
+# print(classification_report(y_test, y_pred_rf_clf, target_names=['Low', 'Medium', 'High']))
 
-# 6. confusion_matrixn for both models
+# 6. confusion matrix for both models
 classes = ['Low', 'Medium', 'High']
 fig, axes = plt.subplots(1, 2, figsize=(15, 6))
-cm_dt = confusion_matrix(y_test, y_pred_dt)
+cm_dt = confusion_matrix(y_test, y_pred_dt_clf)
 sb.heatmap(cm_dt, annot=True, fmt='d', cmap='Blues', ax=axes[0],
            xticklabels=classes, yticklabels=classes, cbar=False)
 axes[0].set_title('Decision Tree Matrix')
 axes[0].set_xlabel('Predicted')
 axes[0].set_ylabel('Actual')
-cm_rf = confusion_matrix(y_test, y_pred_rf)
+cm_rf = confusion_matrix(y_test, y_pred_rf_clf)
 sb.heatmap(cm_rf, annot=True, fmt='d', cmap='Purples', ax=axes[1],
            xticklabels=classes, yticklabels=classes, cbar=False)
 axes[1].set_title('Random Forest Matrix')
@@ -192,7 +192,7 @@ plt.xlim(0, max(sorted_importances_rf) + 0.05)
 plt.savefig(output_dir/"Important_Features_RF.png", bbox_inches='tight')
 plt.close()
 
-# ---- Target 2: Regression: Precdict Productivity Score -----
+# ---- Target 2: Regression: Predict Productivity Score -----
 # 1. Prepare Data (X: Input, Y: Output)
 X_reg = df.drop(columns=['productivity_score'])
 y_reg = df['productivity_score']
@@ -208,23 +208,23 @@ X_test_scaled = scaler.transform(X_test_r)
 # 4. Model 1: Linear Regression
 lr_model = LinearRegression()
 lr_model.fit(X_train_scaled, y_train_r)
-y_pred_lr = lr_model.predict(X_test_scaled)
+y_pred_lr_reg = lr_model.predict(X_test_scaled)
 
 # 5. Model 2: Decision Tree Regressor
 dt_reg = DecisionTreeRegressor(random_state=42)
 dt_reg.fit(X_train_r, y_train_r) 
-y_pred_dt = dt_reg.predict(X_test_r)
+y_pred_dt_reg = dt_reg.predict(X_test_r)
 
 # 6. Model 3: Random Forest Regressor
 rf_reg = RandomForestRegressor(n_estimators=100, random_state=42)
 rf_reg.fit(X_train_r, y_train_r)
-y_pred_rf = rf_reg.predict(X_test_r)
+y_pred_rf_reg = rf_reg.predict(X_test_r)
 
 # 7. Regression Metrics
 models_reg = {
-    "Linear Regression": y_pred_lr,
-    "Decision Tree": y_pred_dt,
-    "Random Forest": y_pred_rf
+    "Linear Regression": y_pred_lr_reg,
+    "Decision Tree": y_pred_dt_reg,
+    "Random Forest": y_pred_rf_reg
 }
 
 results_r = []
@@ -248,7 +248,7 @@ print(comparison_reg_df.to_string(index=False))
 
 # 8. Visualize results for model RandomForest_regression
 plt.figure(figsize=(10, 6))
-plt.scatter(y_test_r, y_pred_rf, alpha=0.4, color='purple', label='Predict')
+plt.scatter(y_test_r, y_pred_rf_reg, alpha=0.4, color='purple', label='Predict')
 plt.plot([y_test_r.min(), y_test_r.max()], [y_test_r.min(), y_test_r.max()], 'r--', lw=2, label='Ideal line (y=x)')
 plt.title("Comparison between actual and predicted values (Random Forest)", fontsize=14)
 plt.xlabel("Actual values")
