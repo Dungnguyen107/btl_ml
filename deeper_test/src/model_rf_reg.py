@@ -332,8 +332,8 @@ results_df.to_csv(output_csv, index=False)
 print(f"\nSaved to: {output_csv}")
 '''
 
-# ========== PHASE 3: OPTIMIZE NUMBER ESTIMATORS (MAX_DEPTH = 14, MIN_SAMPLES_LEAF=12)=========
-'''
+# ========== PHASE 3: OPTIMIZE NUMBER ESTIMATORS (MAX_DEPTH = 14, MIN_SAMPLES_LEAF=10)=========
+
 import pandas as pd
 import numpy as np
 from pathlib import Path as P
@@ -353,7 +353,7 @@ def get_regression_metrics(y_true, y_pred):
 
 # ===== CHOOSE FROM PHASE 1 AND PHASE 2 =====
 SELECTED_MAX_DEPTH = 10
-SELECTED_MIN_SAMPLES_LEAF = 12
+SELECTED_MIN_SAMPLES_LEAF = 10
 
 
 # 1. Path configuration
@@ -426,6 +426,6 @@ print(results_df.to_string(index=False))
 
 results_df.to_csv(output_csv, index=False)
 print(f"\nSaved to: {output_csv}")
-'''
 
-# chọn maxdepth =10, min_samples_leaf=12, estimators =100
+
+# chọn maxdepth =10, min_samples_leaf=10, estimators =100
