@@ -1,0 +1,8 @@
+Decision Tree Regressor Rules - max_depth = 1
+Actual depth: 1
+Number of leaves: 2
+
+|--- focus_score <= 99.99
+|   |--- value: [11.04]
+|--- focus_score >  99.99
+|   |--- value: [49.83]

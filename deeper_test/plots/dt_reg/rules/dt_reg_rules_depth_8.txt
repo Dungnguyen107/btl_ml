@@ -1,0 +1,716 @@
+Decision Tree Regressor Rules - max_depth = 8
+Actual depth: 8
+Number of leaves: 238
+
+|--- focus_score <= 99.99
+|   |--- study_hours <= 3.50
+|   |   |--- focus_score <= 91.74
+|   |   |   |--- social_media_hours <= 5.40
+|   |   |   |   |--- study_hours <= 2.17
+|   |   |   |   |   |--- sleep_hours <= 8.53
+|   |   |   |   |   |   |--- social_media_hours <= 2.86
+|   |   |   |   |   |   |   |--- social_media_hours <= 2.55
+|   |   |   |   |   |   |   |   |--- value: [5.56]
+|   |   |   |   |   |   |   |--- social_media_hours >  2.55
+|   |   |   |   |   |   |   |   |--- value: [20.31]
+|   |   |   |   |   |   |--- social_media_hours >  2.86
+|   |   |   |   |   |   |   |--- sleep_hours <= 4.11
+|   |   |   |   |   |   |   |   |--- value: [12.07]
+|   |   |   |   |   |   |   |--- sleep_hours >  4.11
+|   |   |   |   |   |   |   |   |--- value: [3.62]
+|   |   |   |   |   |--- sleep_hours >  8.53
+|   |   |   |   |   |   |--- notifications_per_day <= 264.00
+|   |   |   |   |   |   |   |--- study_hours <= 0.25
+|   |   |   |   |   |   |   |   |--- value: [12.40]
+|   |   |   |   |   |   |   |--- study_hours >  0.25
+|   |   |   |   |   |   |   |   |--- value: [26.68]
+|   |   |   |   |   |   |--- notifications_per_day >  264.00
+|   |   |   |   |   |   |   |--- value: [0.00]
+|   |   |   |   |--- study_hours >  2.17
+|   |   |   |   |   |--- sleep_hours <= 5.07
+|   |   |   |   |   |   |--- daily_screen_time <= 7.73
+|   |   |   |   |   |   |   |--- sleep_hours <= 4.77
+|   |   |   |   |   |   |   |   |--- value: [17.70]
+|   |   |   |   |   |   |   |--- sleep_hours >  4.77
+|   |   |   |   |   |   |   |   |--- value: [0.00]
+|   |   |   |   |   |   |--- daily_screen_time >  7.73
+|   |   |   |   |   |   |   |--- age <= 20.50
+|   |   |   |   |   |   |   |   |--- value: [14.51]
+|   |   |   |   |   |   |   |--- age >  20.50
+|   |   |   |   |   |   |   |   |--- value: [0.49]
+|   |   |   |   |   |--- sleep_hours >  5.07
+|   |   |   |   |   |   |--- daily_screen_time <= 11.33
+|   |   |   |   |   |   |   |--- daily_screen_time <= 9.21
+|   |   |   |   |   |   |   |   |--- value: [20.53]
+|   |   |   |   |   |   |   |--- daily_screen_time >  9.21
+|   |   |   |   |   |   |   |   |--- value: [36.19]
+|   |   |   |   |   |   |--- daily_screen_time >  11.33
+|   |   |   |   |   |   |   |--- value: [0.00]
+|   |   |   |--- social_media_hours >  5.40
+|   |   |   |   |--- social_media_hours <= 10.51
+|   |   |   |   |   |--- study_hours <= 3.19
+|   |   |   |   |   |   |--- focus_score <= 81.26
+|   |   |   |   |   |   |   |--- daily_screen_time <= 6.45
+|   |   |   |   |   |   |   |   |--- value: [8.93]
+|   |   |   |   |   |   |   |--- daily_screen_time >  6.45
+|   |   |   |   |   |   |   |   |--- value: [0.42]
+|   |   |   |   |   |   |--- focus_score >  81.26
+|   |   |   |   |   |   |   |--- focus_score <= 81.40
+|   |   |   |   |   |   |   |   |--- value: [36.20]
+|   |   |   |   |   |   |   |--- focus_score >  81.40
+|   |   |   |   |   |   |   |   |--- value: [2.18]
+|   |   |   |   |   |--- study_hours >  3.19
+|   |   |   |   |   |   |--- social_media_hours <= 7.05
+|   |   |   |   |   |   |   |--- focus_score <= 84.47
+|   |   |   |   |   |   |   |   |--- value: [19.68]
+|   |   |   |   |   |   |   |--- focus_score >  84.47
+|   |   |   |   |   |   |   |   |--- value: [6.42]
+|   |   |   |   |   |   |--- social_media_hours >  7.05
+|   |   |   |   |   |   |   |--- sleep_hours <= 7.34
+|   |   |   |   |   |   |   |   |--- value: [1.07]
+|   |   |   |   |   |   |   |--- sleep_hours >  7.34
+|   |   |   |   |   |   |   |   |--- value: [6.14]
+|   |   |   |   |--- social_media_hours >  10.51
+|   |   |   |   |   |--- value: [36.20]
+|   |   |--- focus_score >  91.74
+|   |   |   |--- social_media_hours <= 3.92
+|   |   |   |   |--- study_hours <= 1.04
+|   |   |   |   |   |--- sleep_hours <= 6.61
+|   |   |   |   |   |   |--- social_media_hours <= 1.51
+|   |   |   |   |   |   |   |--- study_hours <= 0.65
+|   |   |   |   |   |   |   |   |--- value: [12.34]
+|   |   |   |   |   |   |   |--- study_hours >  0.65
+|   |   |   |   |   |   |   |   |--- value: [26.16]
+|   |   |   |   |   |   |--- social_media_hours >  1.51
+|   |   |   |   |   |   |   |--- social_media_hours <= 2.48
+|   |   |   |   |   |   |   |   |--- value: [8.60]
+|   |   |   |   |   |   |   |--- social_media_hours >  2.48
+|   |   |   |   |   |   |   |   |--- value: [4.16]
+|   |   |   |   |   |--- sleep_hours >  6.61
+|   |   |   |   |   |   |--- age <= 36.50
+|   |   |   |   |   |   |   |--- focus_score <= 96.12
+|   |   |   |   |   |   |   |   |--- value: [6.77]
+|   |   |   |   |   |   |   |--- focus_score >  96.12
+|   |   |   |   |   |   |   |   |--- value: [17.82]
+|   |   |   |   |   |   |--- age >  36.50
+|   |   |   |   |   |   |   |--- social_media_hours <= 2.83
+|   |   |   |   |   |   |   |   |--- value: [44.29]
+|   |   |   |   |   |   |   |--- social_media_hours >  2.83
+|   |   |   |   |   |   |   |   |--- value: [36.20]
+|   |   |   |   |--- study_hours >  1.04
+|   |   |   |   |   |--- sleep_hours <= 5.36
+|   |   |   |   |   |   |--- social_media_hours <= 1.99
+|   |   |   |   |   |   |   |--- study_hours <= 2.53
+|   |   |   |   |   |   |   |   |--- value: [24.45]
+|   |   |   |   |   |   |   |--- study_hours >  2.53
+|   |   |   |   |   |   |   |   |--- value: [57.67]
+|   |   |   |   |   |   |--- social_media_hours >  1.99
+|   |   |   |   |   |   |   |--- focus_score <= 94.45
+|   |   |   |   |   |   |   |   |--- value: [20.02]
+|   |   |   |   |   |   |   |--- focus_score >  94.45
+|   |   |   |   |   |   |   |   |--- value: [11.96]
+|   |   |   |   |   |--- sleep_hours >  5.36
+|   |   |   |   |   |   |--- daily_screen_time <= 5.64
+|   |   |   |   |   |   |   |--- social_media_hours <= 2.43
+|   |   |   |   |   |   |   |   |--- value: [18.65]
+|   |   |   |   |   |   |   |--- social_media_hours >  2.43
+|   |   |   |   |   |   |   |   |--- value: [31.78]
+|   |   |   |   |   |   |--- daily_screen_time >  5.64
+|   |   |   |   |   |   |   |--- daily_screen_time <= 11.71
+|   |   |   |   |   |   |   |   |--- value: [19.63]
+|   |   |   |   |   |   |   |--- daily_screen_time >  11.71
+|   |   |   |   |   |   |   |   |--- value: [37.93]
+|   |   |   |--- social_media_hours >  3.92
+|   |   |   |   |--- sleep_hours <= 6.13
+|   |   |   |   |   |--- study_hours <= 2.22
+|   |   |   |   |   |   |--- focus_score <= 92.51
+|   |   |   |   |   |   |   |--- social_media_hours <= 5.94
+|   |   |   |   |   |   |   |   |--- value: [2.49]
+|   |   |   |   |   |   |   |--- social_media_hours >  5.94
+|   |   |   |   |   |   |   |   |--- value: [16.16]
+|   |   |   |   |   |   |--- focus_score >  92.51
+|   |   |   |   |   |   |   |--- daily_screen_time <= 11.51
+|   |   |   |   |   |   |   |   |--- value: [0.97]
+|   |   |   |   |   |   |   |--- daily_screen_time >  11.51
+|   |   |   |   |   |   |   |   |--- value: [5.62]
+|   |   |   |   |   |--- study_hours >  2.22
+|   |   |   |   |   |   |--- social_media_hours <= 5.33
+|   |   |   |   |   |   |   |--- study_hours <= 3.29
+|   |   |   |   |   |   |   |   |--- value: [11.56]
+|   |   |   |   |   |   |   |--- study_hours >  3.29
+|   |   |   |   |   |   |   |   |--- value: [23.23]
+|   |   |   |   |   |   |--- social_media_hours >  5.33
+|   |   |   |   |   |   |   |--- study_hours <= 3.49
+|   |   |   |   |   |   |   |   |--- value: [0.92]
+|   |   |   |   |   |   |   |--- study_hours >  3.49
+|   |   |   |   |   |   |   |   |--- value: [12.41]
+|   |   |   |   |--- sleep_hours >  6.13
+|   |   |   |   |   |--- social_media_hours <= 6.38
+|   |   |   |   |   |   |--- study_hours <= 2.27
+|   |   |   |   |   |   |   |--- daily_screen_time <= 5.94
+|   |   |   |   |   |   |   |   |--- value: [17.34]
+|   |   |   |   |   |   |   |--- daily_screen_time >  5.94
+|   |   |   |   |   |   |   |   |--- value: [8.53]
+|   |   |   |   |   |   |--- study_hours >  2.27
+|   |   |   |   |   |   |   |--- focus_score <= 96.63
+|   |   |   |   |   |   |   |   |--- value: [21.35]
+|   |   |   |   |   |   |   |--- focus_score >  96.63
+|   |   |   |   |   |   |   |   |--- value: [12.80]
+|   |   |   |   |   |--- social_media_hours >  6.38
+|   |   |   |   |   |   |--- sleep_hours <= 8.84
+|   |   |   |   |   |   |   |--- study_hours <= 3.44
+|   |   |   |   |   |   |   |   |--- value: [2.23]
+|   |   |   |   |   |   |   |--- study_hours >  3.44
+|   |   |   |   |   |   |   |   |--- value: [11.48]
+|   |   |   |   |   |   |--- sleep_hours >  8.84
+|   |   |   |   |   |   |   |--- social_media_hours <= 7.65
+|   |   |   |   |   |   |   |   |--- value: [19.27]
+|   |   |   |   |   |   |   |--- social_media_hours >  7.65
+|   |   |   |   |   |   |   |   |--- value: [0.00]
+|   |--- study_hours >  3.50
+|   |   |--- focus_score <= 87.61
+|   |   |   |--- focus_score <= 81.83
+|   |   |   |   |--- study_hours <= 7.85
+|   |   |   |   |   |--- sleep_hours <= 5.51
+|   |   |   |   |   |   |--- focus_score <= 77.38
+|   |   |   |   |   |   |   |--- notifications_per_day <= 286.50
+|   |   |   |   |   |   |   |   |--- value: [0.31]
+|   |   |   |   |   |   |   |--- notifications_per_day >  286.50
+|   |   |   |   |   |   |   |   |--- value: [5.66]
+|   |   |   |   |   |   |--- focus_score >  77.38
+|   |   |   |   |   |   |   |--- focus_score <= 78.38
+|   |   |   |   |   |   |   |   |--- value: [19.13]
+|   |   |   |   |   |   |   |--- focus_score >  78.38
+|   |   |   |   |   |   |   |   |--- value: [5.67]
+|   |   |   |   |   |--- sleep_hours >  5.51
+|   |   |   |   |   |   |--- study_hours <= 5.53
+|   |   |   |   |   |   |   |--- study_hours <= 3.66
+|   |   |   |   |   |   |   |   |--- value: [5.27]
+|   |   |   |   |   |   |   |--- study_hours >  3.66
+|   |   |   |   |   |   |   |   |--- value: [0.59]
+|   |   |   |   |   |   |--- study_hours >  5.53
+|   |   |   |   |   |   |   |--- value: [7.76]
+|   |   |   |   |--- study_hours >  7.85
+|   |   |   |   |   |--- value: [29.89]
+|   |   |   |--- focus_score >  81.83
+|   |   |   |   |--- study_hours <= 5.86
+|   |   |   |   |   |--- social_media_hours <= 6.48
+|   |   |   |   |   |   |--- focus_score <= 83.94
+|   |   |   |   |   |   |   |--- focus_score <= 83.08
+|   |   |   |   |   |   |   |   |--- value: [5.89]
+|   |   |   |   |   |   |   |--- focus_score >  83.08
+|   |   |   |   |   |   |   |   |--- value: [10.54]
+|   |   |   |   |   |   |--- focus_score >  83.94
+|   |   |   |   |   |   |   |--- notifications_per_day <= 194.50
+|   |   |   |   |   |   |   |   |--- value: [24.61]
+|   |   |   |   |   |   |   |--- notifications_per_day >  194.50
+|   |   |   |   |   |   |   |   |--- value: [20.00]
+|   |   |   |   |   |--- social_media_hours >  6.48
+|   |   |   |   |   |   |--- focus_score <= 84.95
+|   |   |   |   |   |   |   |--- social_media_hours <= 10.40
+|   |   |   |   |   |   |   |   |--- value: [11.26]
+|   |   |   |   |   |   |   |--- social_media_hours >  10.40
+|   |   |   |   |   |   |   |   |--- value: [36.20]
+|   |   |   |   |   |   |--- focus_score >  84.95
+|   |   |   |   |   |   |   |--- study_hours <= 4.18
+|   |   |   |   |   |   |   |   |--- value: [1.22]
+|   |   |   |   |   |   |   |--- study_hours >  4.18
+|   |   |   |   |   |   |   |   |--- value: [6.90]
+|   |   |   |   |--- study_hours >  5.86
+|   |   |   |   |   |--- focus_score <= 85.99
+|   |   |   |   |   |   |--- age <= 31.50
+|   |   |   |   |   |   |   |--- study_hours <= 6.47
+|   |   |   |   |   |   |   |   |--- value: [23.57]
+|   |   |   |   |   |   |   |--- study_hours >  6.47
+|   |   |   |   |   |   |   |   |--- value: [14.52]
+|   |   |   |   |   |   |--- age >  31.50
+|   |   |   |   |   |   |   |--- sleep_hours <= 6.64
+|   |   |   |   |   |   |   |   |--- value: [26.27]
+|   |   |   |   |   |   |   |--- sleep_hours >  6.64
+|   |   |   |   |   |   |   |   |--- value: [36.20]
+|   |   |   |   |   |--- focus_score >  85.99
+|   |   |   |   |   |   |--- age <= 28.50
+|   |   |   |   |   |   |   |--- daily_screen_time <= 11.00
+|   |   |   |   |   |   |   |   |--- value: [21.68]
+|   |   |   |   |   |   |   |--- daily_screen_time >  11.00
+|   |   |   |   |   |   |   |   |--- value: [17.70]
+|   |   |   |   |   |   |--- age >  28.50
+|   |   |   |   |   |   |   |--- age <= 35.00
+|   |   |   |   |   |   |   |   |--- value: [8.18]
+|   |   |   |   |   |   |   |--- age >  35.00
+|   |   |   |   |   |   |   |   |--- value: [2.46]
+|   |   |--- focus_score >  87.61
+|   |   |   |--- focus_score <= 97.53
+|   |   |   |   |--- social_media_hours <= 5.93
+|   |   |   |   |   |--- study_hours <= 5.01
+|   |   |   |   |   |   |--- social_media_hours <= 3.48
+|   |   |   |   |   |   |   |--- focus_score <= 92.74
+|   |   |   |   |   |   |   |   |--- value: [53.87]
+|   |   |   |   |   |   |   |--- focus_score >  92.74
+|   |   |   |   |   |   |   |   |--- value: [34.31]
+|   |   |   |   |   |   |--- social_media_hours >  3.48
+|   |   |   |   |   |   |   |--- social_media_hours <= 5.82
+|   |   |   |   |   |   |   |   |--- value: [22.14]
+|   |   |   |   |   |   |   |--- social_media_hours >  5.82
+|   |   |   |   |   |   |   |   |--- value: [39.27]
+|   |   |   |   |   |--- study_hours >  5.01
+|   |   |   |   |   |   |--- focus_score <= 95.03
+|   |   |   |   |   |   |   |--- daily_screen_time <= 11.69
+|   |   |   |   |   |   |   |   |--- value: [46.97]
+|   |   |   |   |   |   |   |--- daily_screen_time >  11.69
+|   |   |   |   |   |   |   |   |--- value: [33.90]
+|   |   |   |   |   |   |--- focus_score >  95.03
+|   |   |   |   |   |   |   |--- focus_score <= 96.94
+|   |   |   |   |   |   |   |   |--- value: [31.11]
+|   |   |   |   |   |   |   |--- focus_score >  96.94
+|   |   |   |   |   |   |   |   |--- value: [42.18]
+|   |   |   |   |--- social_media_hours >  5.93
+|   |   |   |   |   |--- study_hours <= 5.08
+|   |   |   |   |   |   |--- daily_screen_time <= 11.49
+|   |   |   |   |   |   |   |--- focus_score <= 87.89
+|   |   |   |   |   |   |   |   |--- value: [28.70]
+|   |   |   |   |   |   |   |--- focus_score >  87.89
+|   |   |   |   |   |   |   |   |--- value: [11.46]
+|   |   |   |   |   |   |--- daily_screen_time >  11.49
+|   |   |   |   |   |   |   |--- sleep_hours <= 7.09
+|   |   |   |   |   |   |   |   |--- value: [0.07]
+|   |   |   |   |   |   |   |--- sleep_hours >  7.09
+|   |   |   |   |   |   |   |   |--- value: [5.23]
+|   |   |   |   |   |--- study_hours >  5.08
+|   |   |   |   |   |   |--- social_media_hours <= 8.64
+|   |   |   |   |   |   |   |--- study_hours <= 6.38
+|   |   |   |   |   |   |   |   |--- value: [24.71]
+|   |   |   |   |   |   |   |--- study_hours >  6.38
+|   |   |   |   |   |   |   |   |--- value: [34.47]
+|   |   |   |   |   |   |--- social_media_hours >  8.64
+|   |   |   |   |   |   |   |--- notifications_per_day <= 34.00
+|   |   |   |   |   |   |   |   |--- value: [25.68]
+|   |   |   |   |   |   |   |--- notifications_per_day >  34.00
+|   |   |   |   |   |   |   |   |--- value: [14.05]
+|   |   |   |--- focus_score >  97.53
+|   |   |   |   |--- study_hours <= 5.88
+|   |   |   |   |   |--- notifications_per_day <= 269.50
+|   |   |   |   |   |   |--- notifications_per_day <= 67.00
+|   |   |   |   |   |   |   |--- age <= 31.50
+|   |   |   |   |   |   |   |   |--- value: [10.09]
+|   |   |   |   |   |   |   |--- age >  31.50
+|   |   |   |   |   |   |   |   |--- value: [22.16]
+|   |   |   |   |   |   |--- notifications_per_day >  67.00
+|   |   |   |   |   |   |   |--- focus_score <= 97.64
+|   |   |   |   |   |   |   |   |--- value: [44.11]
+|   |   |   |   |   |   |   |--- focus_score >  97.64
+|   |   |   |   |   |   |   |   |--- value: [26.85]
+|   |   |   |   |   |--- notifications_per_day >  269.50
+|   |   |   |   |   |   |--- sleep_hours <= 4.81
+|   |   |   |   |   |   |   |--- sleep_hours <= 4.32
+|   |   |   |   |   |   |   |   |--- value: [48.35]
+|   |   |   |   |   |   |   |--- sleep_hours >  4.32
+|   |   |   |   |   |   |   |   |--- value: [56.07]
+|   |   |   |   |   |   |--- sleep_hours >  4.81
+|   |   |   |   |   |   |   |--- age <= 20.50
+|   |   |   |   |   |   |   |   |--- value: [42.78]
+|   |   |   |   |   |   |   |--- age >  20.50
+|   |   |   |   |   |   |   |   |--- value: [34.51]
+|   |   |   |   |--- study_hours >  5.88
+|   |   |   |   |   |--- daily_screen_time <= 10.36
+|   |   |   |   |   |   |--- focus_score <= 98.06
+|   |   |   |   |   |   |   |--- age <= 19.00
+|   |   |   |   |   |   |   |   |--- value: [53.94]
+|   |   |   |   |   |   |   |--- age >  19.00
+|   |   |   |   |   |   |   |   |--- value: [36.44]
+|   |   |   |   |   |   |--- focus_score >  98.06
+|   |   |   |   |   |   |   |--- notifications_per_day <= 226.50
+|   |   |   |   |   |   |   |   |--- value: [56.38]
+|   |   |   |   |   |   |   |--- notifications_per_day >  226.50
+|   |   |   |   |   |   |   |   |--- value: [41.33]
+|   |   |   |   |   |--- daily_screen_time >  10.36
+|   |   |   |   |   |   |--- daily_screen_time <= 11.67
+|   |   |   |   |   |   |   |--- focus_score <= 99.59
+|   |   |   |   |   |   |   |   |--- value: [36.15]
+|   |   |   |   |   |   |   |--- focus_score >  99.59
+|   |   |   |   |   |   |   |   |--- value: [28.70]
+|   |   |   |   |   |   |--- daily_screen_time >  11.67
+|   |   |   |   |   |   |   |--- daily_screen_time <= 11.89
+|   |   |   |   |   |   |   |   |--- value: [13.52]
+|   |   |   |   |   |   |   |--- daily_screen_time >  11.89
+|   |   |   |   |   |   |   |   |--- value: [26.23]
+|--- focus_score >  99.99
+|   |--- study_hours <= 4.06
+|   |   |--- study_hours <= 2.52
+|   |   |   |--- social_media_hours <= 2.04
+|   |   |   |   |--- sleep_hours <= 7.04
+|   |   |   |   |   |--- study_hours <= 1.74
+|   |   |   |   |   |   |--- age <= 21.00
+|   |   |   |   |   |   |   |--- sleep_hours <= 5.74
+|   |   |   |   |   |   |   |   |--- value: [9.97]
+|   |   |   |   |   |   |   |--- sleep_hours >  5.74
+|   |   |   |   |   |   |   |   |--- value: [28.27]
+|   |   |   |   |   |   |--- age >  21.00
+|   |   |   |   |   |   |   |--- notifications_per_day <= 99.00
+|   |   |   |   |   |   |   |   |--- value: [29.73]
+|   |   |   |   |   |   |   |--- notifications_per_day >  99.00
+|   |   |   |   |   |   |   |   |--- value: [20.91]
+|   |   |   |   |   |--- study_hours >  1.74
+|   |   |   |   |   |   |--- sleep_hours <= 4.91
+|   |   |   |   |   |   |   |--- social_media_hours <= 1.01
+|   |   |   |   |   |   |   |   |--- value: [43.45]
+|   |   |   |   |   |   |   |--- social_media_hours >  1.01
+|   |   |   |   |   |   |   |   |--- value: [23.60]
+|   |   |   |   |   |   |--- sleep_hours >  4.91
+|   |   |   |   |   |   |   |--- notifications_per_day <= 284.50
+|   |   |   |   |   |   |   |   |--- value: [35.68]
+|   |   |   |   |   |   |   |--- notifications_per_day >  284.50
+|   |   |   |   |   |   |   |   |--- value: [19.90]
+|   |   |   |   |--- sleep_hours >  7.04
+|   |   |   |   |   |--- notifications_per_day <= 113.00
+|   |   |   |   |   |   |--- sleep_hours <= 7.51
+|   |   |   |   |   |   |   |--- daily_screen_time <= 5.22
+|   |   |   |   |   |   |   |   |--- value: [36.41]
+|   |   |   |   |   |   |   |--- daily_screen_time >  5.22
+|   |   |   |   |   |   |   |   |--- value: [49.41]
+|   |   |   |   |   |   |--- sleep_hours >  7.51
+|   |   |   |   |   |   |   |--- sleep_hours <= 8.83
+|   |   |   |   |   |   |   |   |--- value: [50.15]
+|   |   |   |   |   |   |   |--- sleep_hours >  8.83
+|   |   |   |   |   |   |   |   |--- value: [38.08]
+|   |   |   |   |   |--- notifications_per_day >  113.00
+|   |   |   |   |   |   |--- study_hours <= 1.33
+|   |   |   |   |   |   |   |--- daily_screen_time <= 3.03
+|   |   |   |   |   |   |   |   |--- value: [23.31]
+|   |   |   |   |   |   |   |--- daily_screen_time >  3.03
+|   |   |   |   |   |   |   |   |--- value: [31.50]
+|   |   |   |   |   |   |--- study_hours >  1.33
+|   |   |   |   |   |   |   |--- daily_screen_time <= 3.39
+|   |   |   |   |   |   |   |   |--- value: [45.76]
+|   |   |   |   |   |   |   |--- daily_screen_time >  3.39
+|   |   |   |   |   |   |   |   |--- value: [34.29]
+|   |   |   |--- social_media_hours >  2.04
+|   |   |   |   |--- social_media_hours <= 4.83
+|   |   |   |   |   |--- study_hours <= 1.17
+|   |   |   |   |   |   |--- sleep_hours <= 6.82
+|   |   |   |   |   |   |   |--- social_media_hours <= 2.24
+|   |   |   |   |   |   |   |   |--- value: [18.25]
+|   |   |   |   |   |   |   |--- social_media_hours >  2.24
+|   |   |   |   |   |   |   |   |--- value: [7.18]
+|   |   |   |   |   |   |--- sleep_hours >  6.82
+|   |   |   |   |   |   |   |--- social_media_hours <= 3.39
+|   |   |   |   |   |   |   |   |--- value: [21.66]
+|   |   |   |   |   |   |   |--- social_media_hours >  3.39
+|   |   |   |   |   |   |   |   |--- value: [11.96]
+|   |   |   |   |   |--- study_hours >  1.17
+|   |   |   |   |   |   |--- sleep_hours <= 6.05
+|   |   |   |   |   |   |   |--- social_media_hours <= 3.77
+|   |   |   |   |   |   |   |   |--- value: [20.64]
+|   |   |   |   |   |   |   |--- social_media_hours >  3.77
+|   |   |   |   |   |   |   |   |--- value: [5.07]
+|   |   |   |   |   |   |--- sleep_hours >  6.05
+|   |   |   |   |   |   |   |--- social_media_hours <= 2.99
+|   |   |   |   |   |   |   |   |--- value: [30.76]
+|   |   |   |   |   |   |   |--- social_media_hours >  2.99
+|   |   |   |   |   |   |   |   |--- value: [24.34]
+|   |   |   |   |--- social_media_hours >  4.83
+|   |   |   |   |   |--- sleep_hours <= 6.93
+|   |   |   |   |   |   |--- notifications_per_day <= 216.50
+|   |   |   |   |   |   |   |--- study_hours <= 2.38
+|   |   |   |   |   |   |   |   |--- value: [0.00]
+|   |   |   |   |   |   |   |--- study_hours >  2.38
+|   |   |   |   |   |   |   |   |--- value: [0.08]
+|   |   |   |   |   |   |--- notifications_per_day >  216.50
+|   |   |   |   |   |   |   |--- value: [5.73]
+|   |   |   |   |   |--- sleep_hours >  6.93
+|   |   |   |   |   |   |--- social_media_hours <= 6.21
+|   |   |   |   |   |   |   |--- age <= 24.50
+|   |   |   |   |   |   |   |   |--- value: [2.26]
+|   |   |   |   |   |   |   |--- age >  24.50
+|   |   |   |   |   |   |   |   |--- value: [13.81]
+|   |   |   |   |   |   |--- social_media_hours >  6.21
+|   |   |   |   |   |   |   |--- notifications_per_day <= 33.00
+|   |   |   |   |   |   |   |   |--- value: [0.00]
+|   |   |   |   |   |   |   |--- notifications_per_day >  33.00
+|   |   |   |   |   |   |   |   |--- value: [0.00]
+|   |   |--- study_hours >  2.52
+|   |   |   |--- social_media_hours <= 3.05
+|   |   |   |   |--- sleep_hours <= 7.20
+|   |   |   |   |   |--- social_media_hours <= 1.95
+|   |   |   |   |   |   |--- sleep_hours <= 5.04
+|   |   |   |   |   |   |   |--- notifications_per_day <= 178.00
+|   |   |   |   |   |   |   |   |--- value: [43.27]
+|   |   |   |   |   |   |   |--- notifications_per_day >  178.00
+|   |   |   |   |   |   |   |   |--- value: [29.99]
+|   |   |   |   |   |   |--- sleep_hours >  5.04
+|   |   |   |   |   |   |   |--- study_hours <= 3.43
+|   |   |   |   |   |   |   |   |--- value: [46.31]
+|   |   |   |   |   |   |   |--- study_hours >  3.43
+|   |   |   |   |   |   |   |   |--- value: [54.88]
+|   |   |   |   |   |--- social_media_hours >  1.95
+|   |   |   |   |   |   |--- study_hours <= 3.37
+|   |   |   |   |   |   |   |--- social_media_hours <= 2.49
+|   |   |   |   |   |   |   |   |--- value: [36.83]
+|   |   |   |   |   |   |   |--- social_media_hours >  2.49
+|   |   |   |   |   |   |   |   |--- value: [30.10]
+|   |   |   |   |   |   |--- study_hours >  3.37
+|   |   |   |   |   |   |   |--- daily_screen_time <= 2.55
+|   |   |   |   |   |   |   |   |--- value: [63.01]
+|   |   |   |   |   |   |   |--- daily_screen_time >  2.55
+|   |   |   |   |   |   |   |   |--- value: [41.57]
+|   |   |   |   |--- sleep_hours >  7.20
+|   |   |   |   |   |--- study_hours <= 3.65
+|   |   |   |   |   |   |--- social_media_hours <= 1.40
+|   |   |   |   |   |   |   |--- social_media_hours <= 0.94
+|   |   |   |   |   |   |   |   |--- value: [50.28]
+|   |   |   |   |   |   |   |--- social_media_hours >  0.94
+|   |   |   |   |   |   |   |   |--- value: [60.80]
+|   |   |   |   |   |   |--- social_media_hours >  1.40
+|   |   |   |   |   |   |   |--- sleep_hours <= 8.32
+|   |   |   |   |   |   |   |   |--- value: [45.43]
+|   |   |   |   |   |   |   |--- sleep_hours >  8.32
+|   |   |   |   |   |   |   |   |--- value: [52.08]
+|   |   |   |   |   |--- study_hours >  3.65
+|   |   |   |   |   |   |--- social_media_hours <= 1.86
+|   |   |   |   |   |   |   |--- daily_screen_time <= 2.50
+|   |   |   |   |   |   |   |   |--- value: [63.74]
+|   |   |   |   |   |   |   |--- daily_screen_time >  2.50
+|   |   |   |   |   |   |   |   |--- value: [76.14]
+|   |   |   |   |   |   |--- social_media_hours >  1.86
+|   |   |   |   |   |   |   |--- daily_screen_time <= 6.84
+|   |   |   |   |   |   |   |   |--- value: [51.30]
+|   |   |   |   |   |   |   |--- daily_screen_time >  6.84
+|   |   |   |   |   |   |   |   |--- value: [63.87]
+|   |   |   |--- social_media_hours >  3.05
+|   |   |   |   |--- social_media_hours <= 4.32
+|   |   |   |   |   |--- sleep_hours <= 6.31
+|   |   |   |   |   |   |--- study_hours <= 3.40
+|   |   |   |   |   |   |   |--- daily_screen_time <= 3.79
+|   |   |   |   |   |   |   |   |--- value: [40.38]
+|   |   |   |   |   |   |   |--- daily_screen_time >  3.79
+|   |   |   |   |   |   |   |   |--- value: [19.44]
+|   |   |   |   |   |   |--- study_hours >  3.40
+|   |   |   |   |   |   |   |--- notifications_per_day <= 197.00
+|   |   |   |   |   |   |   |   |--- value: [35.36]
+|   |   |   |   |   |   |   |--- notifications_per_day >  197.00
+|   |   |   |   |   |   |   |   |--- value: [26.54]
+|   |   |   |   |   |--- sleep_hours >  6.31
+|   |   |   |   |   |   |--- study_hours <= 2.76
+|   |   |   |   |   |   |   |--- notifications_per_day <= 232.50
+|   |   |   |   |   |   |   |   |--- value: [32.43]
+|   |   |   |   |   |   |   |--- notifications_per_day >  232.50
+|   |   |   |   |   |   |   |   |--- value: [6.83]
+|   |   |   |   |   |   |--- study_hours >  2.76
+|   |   |   |   |   |   |   |--- notifications_per_day <= 56.50
+|   |   |   |   |   |   |   |   |--- value: [46.68]
+|   |   |   |   |   |   |   |--- notifications_per_day >  56.50
+|   |   |   |   |   |   |   |   |--- value: [39.45]
+|   |   |   |   |--- social_media_hours >  4.32
+|   |   |   |   |   |--- social_media_hours <= 5.88
+|   |   |   |   |   |   |--- sleep_hours <= 6.68
+|   |   |   |   |   |   |   |--- study_hours <= 3.92
+|   |   |   |   |   |   |   |   |--- value: [16.07]
+|   |   |   |   |   |   |   |--- study_hours >  3.92
+|   |   |   |   |   |   |   |   |--- value: [25.87]
+|   |   |   |   |   |   |--- sleep_hours >  6.68
+|   |   |   |   |   |   |   |--- study_hours <= 3.75
+|   |   |   |   |   |   |   |   |--- value: [26.07]
+|   |   |   |   |   |   |   |--- study_hours >  3.75
+|   |   |   |   |   |   |   |   |--- value: [36.78]
+|   |   |   |   |   |--- social_media_hours >  5.88
+|   |   |   |   |   |   |--- notifications_per_day <= 47.50
+|   |   |   |   |   |   |   |--- study_hours <= 3.43
+|   |   |   |   |   |   |   |   |--- value: [20.16]
+|   |   |   |   |   |   |   |--- study_hours >  3.43
+|   |   |   |   |   |   |   |   |--- value: [32.32]
+|   |   |   |   |   |   |--- notifications_per_day >  47.50
+|   |   |   |   |   |   |   |--- sleep_hours <= 8.22
+|   |   |   |   |   |   |   |   |--- value: [8.81]
+|   |   |   |   |   |   |   |--- sleep_hours >  8.22
+|   |   |   |   |   |   |   |   |--- value: [22.75]
+|   |--- study_hours >  4.06
+|   |   |--- social_media_hours <= 3.66
+|   |   |   |--- study_hours <= 5.87
+|   |   |   |   |--- sleep_hours <= 6.12
+|   |   |   |   |   |--- social_media_hours <= 2.38
+|   |   |   |   |   |   |--- study_hours <= 4.96
+|   |   |   |   |   |   |   |--- notifications_per_day <= 291.50
+|   |   |   |   |   |   |   |   |--- value: [51.28]
+|   |   |   |   |   |   |   |--- notifications_per_day >  291.50
+|   |   |   |   |   |   |   |   |--- value: [22.17]
+|   |   |   |   |   |   |--- study_hours >  4.96
+|   |   |   |   |   |   |   |--- notifications_per_day <= 185.50
+|   |   |   |   |   |   |   |   |--- value: [67.11]
+|   |   |   |   |   |   |   |--- notifications_per_day >  185.50
+|   |   |   |   |   |   |   |   |--- value: [56.49]
+|   |   |   |   |   |--- social_media_hours >  2.38
+|   |   |   |   |   |   |--- study_hours <= 4.47
+|   |   |   |   |   |   |   |--- notifications_per_day <= 63.50
+|   |   |   |   |   |   |   |   |--- value: [83.44]
+|   |   |   |   |   |   |   |--- notifications_per_day >  63.50
+|   |   |   |   |   |   |   |   |--- value: [37.15]
+|   |   |   |   |   |   |--- study_hours >  4.47
+|   |   |   |   |   |   |   |--- daily_screen_time <= 3.39
+|   |   |   |   |   |   |   |   |--- value: [65.66]
+|   |   |   |   |   |   |   |--- daily_screen_time >  3.39
+|   |   |   |   |   |   |   |   |--- value: [47.20]
+|   |   |   |   |--- sleep_hours >  6.12
+|   |   |   |   |   |--- study_hours <= 5.15
+|   |   |   |   |   |   |--- daily_screen_time <= 3.16
+|   |   |   |   |   |   |   |--- sleep_hours <= 7.08
+|   |   |   |   |   |   |   |   |--- value: [58.15]
+|   |   |   |   |   |   |   |--- sleep_hours >  7.08
+|   |   |   |   |   |   |   |   |--- value: [71.88]
+|   |   |   |   |   |   |--- daily_screen_time >  3.16
+|   |   |   |   |   |   |   |--- notifications_per_day <= 115.50
+|   |   |   |   |   |   |   |   |--- value: [62.00]
+|   |   |   |   |   |   |   |--- notifications_per_day >  115.50
+|   |   |   |   |   |   |   |   |--- value: [54.34]
+|   |   |   |   |   |--- study_hours >  5.15
+|   |   |   |   |   |   |--- social_media_hours <= 2.52
+|   |   |   |   |   |   |   |--- sleep_hours <= 6.94
+|   |   |   |   |   |   |   |   |--- value: [67.51]
+|   |   |   |   |   |   |   |--- sleep_hours >  6.94
+|   |   |   |   |   |   |   |   |--- value: [78.17]
+|   |   |   |   |   |   |--- social_media_hours >  2.52
+|   |   |   |   |   |   |   |--- notifications_per_day <= 129.00
+|   |   |   |   |   |   |   |   |--- value: [69.39]
+|   |   |   |   |   |   |   |--- notifications_per_day >  129.00
+|   |   |   |   |   |   |   |   |--- value: [59.04]
+|   |   |   |--- study_hours >  5.87
+|   |   |   |   |--- sleep_hours <= 6.52
+|   |   |   |   |   |--- social_media_hours <= 2.89
+|   |   |   |   |   |   |--- study_hours <= 7.04
+|   |   |   |   |   |   |   |--- social_media_hours <= 1.44
+|   |   |   |   |   |   |   |   |--- value: [76.40]
+|   |   |   |   |   |   |   |--- social_media_hours >  1.44
+|   |   |   |   |   |   |   |   |--- value: [68.38]
+|   |   |   |   |   |   |--- study_hours >  7.04
+|   |   |   |   |   |   |   |--- sleep_hours <= 4.65
+|   |   |   |   |   |   |   |   |--- value: [72.62]
+|   |   |   |   |   |   |   |--- sleep_hours >  4.65
+|   |   |   |   |   |   |   |   |--- value: [83.06]
+|   |   |   |   |   |--- social_media_hours >  2.89
+|   |   |   |   |   |   |--- study_hours <= 6.68
+|   |   |   |   |   |   |   |--- sleep_hours <= 4.93
+|   |   |   |   |   |   |   |   |--- value: [45.52]
+|   |   |   |   |   |   |   |--- sleep_hours >  4.93
+|   |   |   |   |   |   |   |   |--- value: [58.58]
+|   |   |   |   |   |   |--- study_hours >  6.68
+|   |   |   |   |   |   |   |--- sleep_hours <= 4.52
+|   |   |   |   |   |   |   |   |--- value: [57.95]
+|   |   |   |   |   |   |   |--- sleep_hours >  4.52
+|   |   |   |   |   |   |   |   |--- value: [69.05]
+|   |   |   |   |--- sleep_hours >  6.52
+|   |   |   |   |   |--- study_hours <= 7.09
+|   |   |   |   |   |   |--- social_media_hours <= 2.41
+|   |   |   |   |   |   |   |--- study_hours <= 6.40
+|   |   |   |   |   |   |   |   |--- value: [76.95]
+|   |   |   |   |   |   |   |--- study_hours >  6.40
+|   |   |   |   |   |   |   |   |--- value: [85.53]
+|   |   |   |   |   |   |--- social_media_hours >  2.41
+|   |   |   |   |   |   |   |--- notifications_per_day <= 232.50
+|   |   |   |   |   |   |   |   |--- value: [75.65]
+|   |   |   |   |   |   |   |--- notifications_per_day >  232.50
+|   |   |   |   |   |   |   |   |--- value: [66.96]
+|   |   |   |   |   |--- study_hours >  7.09
+|   |   |   |   |   |   |--- social_media_hours <= 2.64
+|   |   |   |   |   |   |   |--- age <= 38.00
+|   |   |   |   |   |   |   |   |--- value: [94.05]
+|   |   |   |   |   |   |   |--- age >  38.00
+|   |   |   |   |   |   |   |   |--- value: [75.69]
+|   |   |   |   |   |   |--- social_media_hours >  2.64
+|   |   |   |   |   |   |   |--- sleep_hours <= 8.74
+|   |   |   |   |   |   |   |   |--- value: [81.41]
+|   |   |   |   |   |   |   |--- sleep_hours >  8.74
+|   |   |   |   |   |   |   |   |--- value: [94.60]
+|   |   |--- social_media_hours >  3.66
+|   |   |   |--- study_hours <= 6.57
+|   |   |   |   |--- addiction_level <= 1.50
+|   |   |   |   |   |--- sleep_hours <= 6.52
+|   |   |   |   |   |   |--- study_hours <= 5.78
+|   |   |   |   |   |   |   |--- notifications_per_day <= 84.50
+|   |   |   |   |   |   |   |   |--- value: [44.70]
+|   |   |   |   |   |   |   |--- notifications_per_day >  84.50
+|   |   |   |   |   |   |   |   |--- value: [35.57]
+|   |   |   |   |   |   |--- study_hours >  5.78
+|   |   |   |   |   |   |   |--- sleep_hours <= 6.32
+|   |   |   |   |   |   |   |   |--- value: [50.26]
+|   |   |   |   |   |   |   |--- sleep_hours >  6.32
+|   |   |   |   |   |   |   |   |--- value: [70.90]
+|   |   |   |   |   |--- sleep_hours >  6.52
+|   |   |   |   |   |   |--- study_hours <= 5.10
+|   |   |   |   |   |   |   |--- study_hours <= 4.12
+|   |   |   |   |   |   |   |   |--- value: [55.97]
+|   |   |   |   |   |   |   |--- study_hours >  4.12
+|   |   |   |   |   |   |   |   |--- value: [44.60]
+|   |   |   |   |   |   |--- study_hours >  5.10
+|   |   |   |   |   |   |   |--- notifications_per_day <= 154.50
+|   |   |   |   |   |   |   |   |--- value: [63.10]
+|   |   |   |   |   |   |   |--- notifications_per_day >  154.50
+|   |   |   |   |   |   |   |   |--- value: [54.27]
+|   |   |   |   |--- addiction_level >  1.50
+|   |   |   |   |   |--- social_media_hours <= 7.85
+|   |   |   |   |   |   |--- sleep_hours <= 6.97
+|   |   |   |   |   |   |   |--- sleep_hours <= 4.19
+|   |   |   |   |   |   |   |   |--- value: [8.96]
+|   |   |   |   |   |   |   |--- sleep_hours >  4.19
+|   |   |   |   |   |   |   |   |--- value: [34.79]
+|   |   |   |   |   |   |--- sleep_hours >  6.97
+|   |   |   |   |   |   |   |--- study_hours <= 5.49
+|   |   |   |   |   |   |   |   |--- value: [37.38]
+|   |   |   |   |   |   |   |--- study_hours >  5.49
+|   |   |   |   |   |   |   |   |--- value: [46.61]
+|   |   |   |   |   |--- social_media_hours >  7.85
+|   |   |   |   |   |   |--- age <= 35.00
+|   |   |   |   |   |   |   |--- study_hours <= 4.15
+|   |   |   |   |   |   |   |   |--- value: [33.12]
+|   |   |   |   |   |   |   |--- study_hours >  4.15
+|   |   |   |   |   |   |   |   |--- value: [8.45]
+|   |   |   |   |   |   |--- age >  35.00
+|   |   |   |   |   |   |   |--- notifications_per_day <= 144.50
+|   |   |   |   |   |   |   |   |--- value: [27.43]
+|   |   |   |   |   |   |   |--- notifications_per_day >  144.50
+|   |   |   |   |   |   |   |   |--- value: [34.25]
+|   |   |   |--- study_hours >  6.57
+|   |   |   |   |--- social_media_hours <= 6.17
+|   |   |   |   |   |--- sleep_hours <= 7.87
+|   |   |   |   |   |   |--- social_media_hours <= 4.94
+|   |   |   |   |   |   |   |--- sleep_hours <= 5.13
+|   |   |   |   |   |   |   |   |--- value: [58.35]
+|   |   |   |   |   |   |   |--- sleep_hours >  5.13
+|   |   |   |   |   |   |   |   |--- value: [67.93]
+|   |   |   |   |   |   |--- social_media_hours >  4.94
+|   |   |   |   |   |   |   |--- sleep_hours <= 5.41
+|   |   |   |   |   |   |   |   |--- value: [48.15]
+|   |   |   |   |   |   |   |--- sleep_hours >  5.41
+|   |   |   |   |   |   |   |   |--- value: [59.09]
+|   |   |   |   |   |--- sleep_hours >  7.87
+|   |   |   |   |   |   |--- daily_screen_time <= 5.74
+|   |   |   |   |   |   |   |--- age <= 17.00
+|   |   |   |   |   |   |   |   |--- value: [72.12]
+|   |   |   |   |   |   |   |--- age >  17.00
+|   |   |   |   |   |   |   |   |--- value: [90.63]
+|   |   |   |   |   |   |--- daily_screen_time >  5.74
+|   |   |   |   |   |   |   |--- study_hours <= 7.34
+|   |   |   |   |   |   |   |   |--- value: [70.10]
+|   |   |   |   |   |   |   |--- study_hours >  7.34
+|   |   |   |   |   |   |   |   |--- value: [77.71]
+|   |   |   |   |--- social_media_hours >  6.17
+|   |   |   |   |   |--- sleep_hours <= 6.20
+|   |   |   |   |   |   |--- social_media_hours <= 6.98
+|   |   |   |   |   |   |   |--- sleep_hours <= 4.31
+|   |   |   |   |   |   |   |   |--- value: [30.21]
+|   |   |   |   |   |   |   |--- sleep_hours >  4.31
+|   |   |   |   |   |   |   |   |--- value: [43.44]
+|   |   |   |   |   |   |--- social_media_hours >  6.98
+|   |   |   |   |   |   |   |--- notifications_per_day <= 216.00
+|   |   |   |   |   |   |   |   |--- value: [30.53]
+|   |   |   |   |   |   |   |--- notifications_per_day >  216.00
+|   |   |   |   |   |   |   |   |--- value: [16.41]
+|   |   |   |   |   |--- sleep_hours >  6.20
+|   |   |   |   |   |   |--- social_media_hours <= 7.37
+|   |   |   |   |   |   |   |--- sleep_hours <= 7.20
+|   |   |   |   |   |   |   |   |--- value: [48.49]
+|   |   |   |   |   |   |   |--- sleep_hours >  7.20
+|   |   |   |   |   |   |   |   |--- value: [56.83]
+|   |   |   |   |   |   |--- social_media_hours >  7.37
+|   |   |   |   |   |   |   |--- sleep_hours <= 6.29
+|   |   |   |   |   |   |   |   |--- value: [59.66]
+|   |   |   |   |   |   |   |--- sleep_hours >  6.29
+|   |   |   |   |   |   |   |   |--- value: [40.03]

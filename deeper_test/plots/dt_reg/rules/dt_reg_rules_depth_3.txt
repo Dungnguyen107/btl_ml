@@ -1,0 +1,26 @@
+Decision Tree Regressor Rules - max_depth = 3
+Actual depth: 3
+Number of leaves: 8
+
+|--- focus_score <= 99.99
+|   |--- study_hours <= 3.50
+|   |   |--- focus_score <= 91.74
+|   |   |   |--- value: [3.13]
+|   |   |--- focus_score >  91.74
+|   |   |   |--- value: [12.55]
+|   |--- study_hours >  3.50
+|   |   |--- focus_score <= 87.61
+|   |   |   |--- value: [8.86]
+|   |   |--- focus_score >  87.61
+|   |   |   |--- value: [23.75]
+|--- focus_score >  99.99
+|   |--- study_hours <= 4.06
+|   |   |--- study_hours <= 2.52
+|   |   |   |--- value: [24.00]
+|   |   |--- study_hours >  2.52
+|   |   |   |--- value: [38.21]
+|   |--- study_hours >  4.06
+|   |   |--- social_media_hours <= 3.66
+|   |   |   |--- value: [68.06]
+|   |   |--- social_media_hours >  3.66
+|   |   |   |--- value: [50.29]

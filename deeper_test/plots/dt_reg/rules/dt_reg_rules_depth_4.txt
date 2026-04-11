@@ -1,0 +1,50 @@
+Decision Tree Regressor Rules - max_depth = 4
+Actual depth: 4
+Number of leaves: 16
+
+|--- focus_score <= 99.99
+|   |--- study_hours <= 3.50
+|   |   |--- focus_score <= 91.74
+|   |   |   |--- social_media_hours <= 5.40
+|   |   |   |   |--- value: [6.26]
+|   |   |   |--- social_media_hours >  5.40
+|   |   |   |   |--- value: [1.67]
+|   |   |--- focus_score >  91.74
+|   |   |   |--- social_media_hours <= 3.92
+|   |   |   |   |--- value: [15.54]
+|   |   |   |--- social_media_hours >  3.92
+|   |   |   |   |--- value: [9.38]
+|   |--- study_hours >  3.50
+|   |   |--- focus_score <= 87.61
+|   |   |   |--- focus_score <= 81.83
+|   |   |   |   |--- value: [3.92]
+|   |   |   |--- focus_score >  81.83
+|   |   |   |   |--- value: [12.63]
+|   |   |--- focus_score >  87.61
+|   |   |   |--- focus_score <= 97.53
+|   |   |   |   |--- value: [21.21]
+|   |   |   |--- focus_score >  97.53
+|   |   |   |   |--- value: [31.85]
+|--- focus_score >  99.99
+|   |--- study_hours <= 4.06
+|   |   |--- study_hours <= 2.52
+|   |   |   |--- social_media_hours <= 2.04
+|   |   |   |   |--- value: [31.95]
+|   |   |   |--- social_media_hours >  2.04
+|   |   |   |   |--- value: [19.97]
+|   |   |--- study_hours >  2.52
+|   |   |   |--- social_media_hours <= 3.05
+|   |   |   |   |--- value: [45.45]
+|   |   |   |--- social_media_hours >  3.05
+|   |   |   |   |--- value: [29.25]
+|   |--- study_hours >  4.06
+|   |   |--- social_media_hours <= 3.66
+|   |   |   |--- study_hours <= 5.87
+|   |   |   |   |--- value: [58.17]
+|   |   |   |--- study_hours >  5.87
+|   |   |   |   |--- value: [77.25]
+|   |   |--- social_media_hours >  3.66
+|   |   |   |--- study_hours <= 6.57
+|   |   |   |   |--- value: [43.54]
+|   |   |   |--- study_hours >  6.57
+|   |   |   |   |--- value: [59.76]
