@@ -1,0 +1,254 @@
+Decision Tree Rules - max_depth = 14
+Actual depth: 14
+Number of leaves: 111
+
+|--- social_media_hours <= 4.99
+|   |--- social_media_hours <= 2.00
+|   |   |--- notifications_per_day <= 23.50
+|   |   |   |--- age <= 21.00
+|   |   |   |   |--- class: 1
+|   |   |   |--- age >  21.00
+|   |   |   |   |--- class: 0
+|   |   |--- notifications_per_day >  23.50
+|   |   |   |--- daily_screen_time <= 2.26
+|   |   |   |   |--- notifications_per_day <= 96.50
+|   |   |   |   |   |--- notifications_per_day <= 95.00
+|   |   |   |   |   |   |--- social_media_hours <= 1.38
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- social_media_hours >  1.38
+|   |   |   |   |   |   |   |--- study_hours <= 4.99
+|   |   |   |   |   |   |   |   |--- daily_screen_time <= 2.25
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- daily_screen_time >  2.25
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- study_hours >  4.99
+|   |   |   |   |   |   |   |   |--- age <= 34.50
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- age >  34.50
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notifications_per_day >  95.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- notifications_per_day >  96.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- daily_screen_time >  2.26
+|   |   |   |   |--- sleep_hours <= 4.29
+|   |   |   |   |   |--- notifications_per_day <= 286.50
+|   |   |   |   |   |   |--- age <= 21.50
+|   |   |   |   |   |   |   |--- daily_screen_time <= 2.72
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- daily_screen_time >  2.72
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age >  21.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- notifications_per_day >  286.50
+|   |   |   |   |   |   |--- notifications_per_day <= 294.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- notifications_per_day >  294.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- sleep_hours >  4.29
+|   |   |   |   |   |--- productivity_score <= 94.82
+|   |   |   |   |   |   |--- daily_screen_time <= 6.61
+|   |   |   |   |   |   |   |--- daily_screen_time <= 2.54
+|   |   |   |   |   |   |   |   |--- daily_screen_time <= 2.53
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- daily_screen_time >  2.53
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- daily_screen_time >  2.54
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- daily_screen_time >  6.61
+|   |   |   |   |   |   |   |--- age <= 16.50
+|   |   |   |   |   |   |   |   |--- study_hours <= 5.75
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- study_hours >  5.75
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- age >  16.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- productivity_score >  94.82
+|   |   |   |   |   |   |--- productivity_score <= 95.43
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- productivity_score >  95.43
+|   |   |   |   |   |   |   |--- sleep_hours <= 8.49
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- sleep_hours >  8.49
+|   |   |   |   |   |   |   |   |--- sleep_hours <= 8.59
+|   |   |   |   |   |   |   |   |   |--- study_hours <= 7.52
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- study_hours >  7.52
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- sleep_hours >  8.59
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |--- social_media_hours >  2.00
+|   |   |--- focus_score <= 70.47
+|   |   |   |--- class: 2
+|   |   |--- focus_score >  70.47
+|   |   |   |--- daily_screen_time <= 2.43
+|   |   |   |   |--- social_media_hours <= 2.95
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- social_media_hours >  2.95
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- daily_screen_time >  2.43
+|   |   |   |   |--- social_media_hours <= 3.75
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- social_media_hours >  3.75
+|   |   |   |   |   |--- social_media_hours <= 3.76
+|   |   |   |   |   |   |--- daily_screen_time <= 8.64
+|   |   |   |   |   |   |   |--- daily_screen_time <= 3.62
+|   |   |   |   |   |   |   |   |--- sleep_hours <= 5.81
+|   |   |   |   |   |   |   |   |   |--- study_hours <= 4.69
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- study_hours >  4.69
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- sleep_hours >  5.81
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- daily_screen_time >  3.62
+|   |   |   |   |   |   |   |   |--- productivity_score <= 87.84
+|   |   |   |   |   |   |   |   |   |--- focus_score <= 89.13
+|   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |   |--- focus_score >  89.13
+|   |   |   |   |   |   |   |   |   |   |--- daily_screen_time <= 6.81
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- daily_screen_time >  6.81
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |--- productivity_score >  87.84
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- daily_screen_time >  8.64
+|   |   |   |   |   |   |   |--- productivity_score <= 13.49
+|   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |--- productivity_score >  13.49
+|   |   |   |   |   |   |   |   |--- study_hours <= 4.80
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- study_hours >  4.80
+|   |   |   |   |   |   |   |   |   |--- productivity_score <= 66.79
+|   |   |   |   |   |   |   |   |   |   |--- sleep_hours <= 4.84
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- sleep_hours >  4.84
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |   |--- productivity_score >  66.79
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- social_media_hours >  3.76
+|   |   |   |   |   |   |--- class: 1
+|--- social_media_hours >  4.99
+|   |--- study_hours <= 2.38
+|   |   |--- study_hours <= 2.36
+|   |   |   |--- social_media_hours <= 10.22
+|   |   |   |   |--- sleep_hours <= 6.54
+|   |   |   |   |   |--- focus_score <= 75.12
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- focus_score >  75.12
+|   |   |   |   |   |   |--- focus_score <= 75.23
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- focus_score >  75.23
+|   |   |   |   |   |   |   |--- social_media_hours <= 7.38
+|   |   |   |   |   |   |   |   |--- notifications_per_day <= 195.50
+|   |   |   |   |   |   |   |   |   |--- study_hours <= 0.12
+|   |   |   |   |   |   |   |   |   |   |--- study_hours <= 0.09
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |   |   |--- study_hours >  0.09
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- study_hours >  0.12
+|   |   |   |   |   |   |   |   |   |   |--- age <= 37.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |   |   |--- age >  37.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- notifications_per_day >  195.50
+|   |   |   |   |   |   |   |   |   |--- notifications_per_day <= 199.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- notifications_per_day >  199.50
+|   |   |   |   |   |   |   |   |   |   |--- study_hours <= 1.42
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- study_hours >  1.42
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |--- social_media_hours >  7.38
+|   |   |   |   |   |   |   |   |--- social_media_hours <= 7.46
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- social_media_hours >  7.46
+|   |   |   |   |   |   |   |   |   |--- social_media_hours <= 8.04
+|   |   |   |   |   |   |   |   |   |   |--- sleep_hours <= 6.11
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |   |   |--- sleep_hours >  6.11
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- social_media_hours >  8.04
+|   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- sleep_hours >  6.54
+|   |   |   |   |   |--- daily_screen_time <= 11.82
+|   |   |   |   |   |   |--- social_media_hours <= 7.49
+|   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |--- social_media_hours >  7.49
+|   |   |   |   |   |   |   |--- social_media_hours <= 7.51
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- social_media_hours >  7.51
+|   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- daily_screen_time >  11.82
+|   |   |   |   |   |   |--- daily_screen_time <= 11.86
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- daily_screen_time >  11.86
+|   |   |   |   |   |   |   |--- class: 2
+|   |   |   |--- social_media_hours >  10.22
+|   |   |   |   |--- study_hours <= 1.33
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- study_hours >  1.33
+|   |   |   |   |   |--- class: 2
+|   |   |--- study_hours >  2.36
+|   |   |   |--- focus_score <= 84.97
+|   |   |   |   |--- class: 2
+|   |   |   |--- focus_score >  84.97
+|   |   |   |   |--- class: 1
+|   |--- study_hours >  2.38
+|   |   |--- daily_screen_time <= 10.82
+|   |   |   |--- daily_screen_time <= 10.82
+|   |   |   |   |--- age <= 30.50
+|   |   |   |   |   |--- productivity_score <= 73.16
+|   |   |   |   |   |   |--- sleep_hours <= 5.46
+|   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |--- sleep_hours >  5.46
+|   |   |   |   |   |   |   |--- sleep_hours <= 5.47
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- sleep_hours >  5.47
+|   |   |   |   |   |   |   |   |--- social_media_hours <= 6.42
+|   |   |   |   |   |   |   |   |   |--- social_media_hours <= 5.02
+|   |   |   |   |   |   |   |   |   |   |--- notifications_per_day <= 161.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- notifications_per_day >  161.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |   |--- social_media_hours >  5.02
+|   |   |   |   |   |   |   |   |   |   |--- age <= 29.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- age >  29.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- social_media_hours >  6.42
+|   |   |   |   |   |   |   |   |   |--- focus_score <= 96.59
+|   |   |   |   |   |   |   |   |   |   |--- daily_screen_time <= 10.74
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- daily_screen_time >  10.74
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- focus_score >  96.59
+|   |   |   |   |   |   |   |   |   |   |--- study_hours <= 2.66
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- study_hours >  2.66
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |--- productivity_score >  73.16
+|   |   |   |   |   |   |--- sleep_hours <= 6.71
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- sleep_hours >  6.71
+|   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- age >  30.50
+|   |   |   |   |   |--- study_hours <= 4.39
+|   |   |   |   |   |   |--- study_hours <= 4.38
+|   |   |   |   |   |   |   |--- social_media_hours <= 5.35
+|   |   |   |   |   |   |   |   |--- social_media_hours <= 5.33
+|   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |--- social_media_hours >  5.33
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- social_media_hours >  5.35
+|   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |--- study_hours >  4.38
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- study_hours >  4.39
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |--- daily_screen_time >  10.82
+|   |   |   |   |--- age <= 18.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- age >  18.00
+|   |   |   |   |   |--- class: 2
+|   |   |--- daily_screen_time >  10.82
+|   |   |   |--- class: 2

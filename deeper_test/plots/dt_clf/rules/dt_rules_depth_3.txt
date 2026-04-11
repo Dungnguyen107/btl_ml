@@ -1,0 +1,26 @@
+Decision Tree Rules - max_depth = 3
+Actual depth: 3
+Number of leaves: 8
+
+|--- social_media_hours <= 4.99
+|   |--- social_media_hours <= 2.00
+|   |   |--- notifications_per_day <= 23.50
+|   |   |   |--- class: 0
+|   |   |--- notifications_per_day >  23.50
+|   |   |   |--- class: 0
+|   |--- social_media_hours >  2.00
+|   |   |--- focus_score <= 70.47
+|   |   |   |--- class: 2
+|   |   |--- focus_score >  70.47
+|   |   |   |--- class: 1
+|--- social_media_hours >  4.99
+|   |--- study_hours <= 2.38
+|   |   |--- study_hours <= 2.36
+|   |   |   |--- class: 2
+|   |   |--- study_hours >  2.36
+|   |   |   |--- class: 1
+|   |--- study_hours >  2.38
+|   |   |--- daily_screen_time <= 10.82
+|   |   |   |--- class: 2
+|   |   |--- daily_screen_time >  10.82
+|   |   |   |--- class: 2

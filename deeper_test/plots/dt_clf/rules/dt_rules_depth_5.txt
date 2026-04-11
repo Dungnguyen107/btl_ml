@@ -1,0 +1,68 @@
+Decision Tree Rules - max_depth = 5
+Actual depth: 5
+Number of leaves: 22
+
+|--- social_media_hours <= 4.99
+|   |--- social_media_hours <= 2.00
+|   |   |--- notifications_per_day <= 23.50
+|   |   |   |--- age <= 21.00
+|   |   |   |   |--- class: 1
+|   |   |   |--- age >  21.00
+|   |   |   |   |--- class: 0
+|   |   |--- notifications_per_day >  23.50
+|   |   |   |--- daily_screen_time <= 2.26
+|   |   |   |   |--- notifications_per_day <= 96.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- notifications_per_day >  96.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- daily_screen_time >  2.26
+|   |   |   |   |--- sleep_hours <= 4.29
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- sleep_hours >  4.29
+|   |   |   |   |   |--- class: 0
+|   |--- social_media_hours >  2.00
+|   |   |--- focus_score <= 70.47
+|   |   |   |--- class: 2
+|   |   |--- focus_score >  70.47
+|   |   |   |--- daily_screen_time <= 2.43
+|   |   |   |   |--- social_media_hours <= 2.95
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- social_media_hours >  2.95
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- daily_screen_time >  2.43
+|   |   |   |   |--- social_media_hours <= 3.75
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- social_media_hours >  3.75
+|   |   |   |   |   |--- class: 1
+|--- social_media_hours >  4.99
+|   |--- study_hours <= 2.38
+|   |   |--- study_hours <= 2.36
+|   |   |   |--- social_media_hours <= 10.22
+|   |   |   |   |--- sleep_hours <= 6.54
+|   |   |   |   |   |--- class: 2
+|   |   |   |   |--- sleep_hours >  6.54
+|   |   |   |   |   |--- class: 2
+|   |   |   |--- social_media_hours >  10.22
+|   |   |   |   |--- focus_score <= 82.33
+|   |   |   |   |   |--- class: 2
+|   |   |   |   |--- focus_score >  82.33
+|   |   |   |   |   |--- class: 1
+|   |   |--- study_hours >  2.36
+|   |   |   |--- social_media_hours <= 6.34
+|   |   |   |   |--- class: 1
+|   |   |   |--- social_media_hours >  6.34
+|   |   |   |   |--- class: 2
+|   |--- study_hours >  2.38
+|   |   |--- daily_screen_time <= 10.82
+|   |   |   |--- daily_screen_time <= 10.82
+|   |   |   |   |--- age <= 30.50
+|   |   |   |   |   |--- class: 2
+|   |   |   |   |--- age >  30.50
+|   |   |   |   |   |--- class: 2
+|   |   |   |--- daily_screen_time >  10.82
+|   |   |   |   |--- notifications_per_day <= 234.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- notifications_per_day >  234.00
+|   |   |   |   |   |--- class: 2
+|   |   |--- daily_screen_time >  10.82
+|   |   |   |--- class: 2

@@ -1,0 +1,8 @@
+Decision Tree Rules - max_depth = 1
+Actual depth: 1
+Number of leaves: 2
+
+|--- social_media_hours <= 4.99
+|   |--- class: 1
+|--- social_media_hours >  4.99
+|   |--- class: 2
