@@ -341,7 +341,7 @@ print(f"\nSaved to: {output_csv}")
 '''
 
 # ========== PHASE 3: OPTIMIZE NUMBER ESTIMATORS (MAX_DEPTH = 14, MIN_SAMPLES_LEAF=1(DEFAULT))=========
-'''
+
 import pandas as pd
 import numpy as np
 from pathlib import Path as P
@@ -435,6 +435,55 @@ print(results_df.to_string(index=False))
 
 results_df.to_csv(output_csv, index=False)
 print(f"\nSaved to: {output_csv}")
-'''
-# LỰA KHOẢNG NUMBER 55-60 ESTIMATORS
 
+# LỰA KHOẢNG NUMBER 55 ESTIMATORS
+import matplotlib.pyplot as plt
+import seaborn as sb
+rf_clf = RandomForestClassifier(
+    n_estimators=55,
+    random_state=42,
+    max_depth=14,
+    min_samples_leaf=1
+)
+
+rf_clf.fit(X_train, y_train)
+
+# 6. Feature importance
+features = X_class.columns
+rf_importances = rf_clf.feature_importances_
+
+indices_rf = np.argsort(rf_importances)[::-1]
+sorted_features_rf = [features[i] for i in indices_rf]
+sorted_importances_rf = rf_importances[indices_rf]
+
+importance_df = pd.DataFrame({
+    "Feature": sorted_features_rf,
+    "Importance": sorted_importances_rf
+})
+
+# Save CSV
+importance_df.to_csv(output_dir / "rf_feature_importance.csv", index=False)
+
+# Plot
+plt.figure(figsize=(12, 7))
+ax_rf = sb.barplot(
+    x=sorted_importances_rf,
+    y=sorted_features_rf,
+    hue=sorted_features_rf,
+    palette="Purples_r",
+    legend=False
+)
+
+for i, v in enumerate(sorted_importances_rf):
+    ax_rf.text(v + 0.005, i, f"{v:.4f}", va="center", fontsize=10, fontweight="bold")
+
+plt.title("Top Factors Influencing Social Media Addiction (Random Forest)", fontsize=14)
+plt.xlabel("Importance Score")
+plt.ylabel("Features")
+plt.xlim(0, max(sorted_importances_rf) + 0.05)
+plt.tight_layout()
+plt.savefig(output_dir / "rf_feature_importance.png", bbox_inches="tight")
+plt.close()
+
+print(f"Feature importance CSV saved to: {output_dir / 'rf_feature_importance.csv'}")
+print(f"Feature importance plot saved to: {output_dir / 'rf_feature_importance.png'}")
